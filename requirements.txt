@@ -34,5 +34,5 @@ pygame-ce==2.5.8
 # garantizar el almacen de CAs parcheado: <2026.10.18 incluye CAs emSign con
 # claves de intermediario comprometidas.
 requests==2.34.2
-certifi==2026.10.23
+certifi==2026.11.20
 websocket-client==1.9.2
