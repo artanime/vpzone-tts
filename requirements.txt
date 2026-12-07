@@ -22,7 +22,7 @@ edge-tts==7.2.8
 pyttsx3==2.99
 
 # Proveedor TTS neuronal local/offline (Piper, ONNX)
-piper-tts==1.8.0
+piper-tts==1.9.0
 onnxruntime==1.31.0
 
 # Reproducción de audio (MP3/WAV)
