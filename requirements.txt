@@ -27,7 +27,7 @@ onnxruntime==1.31.0
 
 # Reproducción de audio (MP3/WAV)
 # En Python 3.13+ usar pygame-ce (trae ruedas cp313/cp314).
-pygame-ce==2.5.8
+pygame-ce==2.5.9
 
 # Cliente HTTP/WebSocket de VPZone y Woupi
 # certifi va fijado explicitamente (es dependencia transitiva de requests) para
